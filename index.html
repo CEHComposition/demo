@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Cinematic Compositing Using Character-Environment-Harmonized Video Generation Models">
+  <!-- TODO: Write a compelling 150-160 character description of your research -->
+  <meta name="description" content="An end-to-end video diffusion framework for cinematic compositing with character-environment physical interaction and lighting harmonization.">
+  <!-- TODO: Add 5-10 relevant keywords for your research area -->
+  <meta name="keywords" content="cinematic compositing, green-screen compositing, video editing, relighting, inpainting, video diffusion, RGB-D denoising">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <!-- TODO: Same as paper title above -->
+  <meta property="og:title" content="Cinematic Compositing Using Character-Environment-Harmonized Video Generation Models">
+  <!-- TODO: Same as description above -->
+  <meta property="og:description" content="An end-to-end video diffusion framework for cinematic compositing with character-environment physical interaction and lighting harmonization.">
+  <!-- TODO: Replace with your actual website URL -->
+  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
+  <!-- TODO: Create a 1200x630px preview image and update path -->
+  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cinematic Compositing Using Character-Environment-Harmonized Video Generation Models - Research Preview">
+  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="cinematic compositing">
+  <meta property="article:tag" content="video editing">
+
+  <!-- Academic/Research Specific -->
+  <meta name="citation_title" content="Cinematic Compositing Using Character-Environment-Harmonized Video Generation Models">
+  <meta name="citation_publication_date" content="2026">
+  
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+
+  <title>Cinematic Compositing Using Character-Environment-Harmonized Video Generation Models</title>
+  
+
+  
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+  
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+  
+  <!-- Structured Data for Academic Papers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Cinematic Compositing Using Character-Environment-Harmonized Video Generation Models",
+    "description": "An end-to-end video diffusion framework for cinematic compositing with character-environment physical interaction and lighting harmonization.",
+    "datePublished": "2026-01-01",
+    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
+    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
+    "keywords": ["cinematic compositing", "green-screen compositing", "video editing", "relighting", "inpainting", "video diffusion", "RGB-D denoising"],
+    "abstract": "Cinematic compositing aims to integrate green-screen characters into novel environments while maintaining physical and photometric realism. Previous methods often fail to capture the complex bidirectional interactions between characters and their surroundings, which we characterize as Character-to-Environment (C2E) physical interaction and Environment-to-Character (E2C) lighting harmonization. To address this, we propose an end-to-end video diffusion framework that jointly models C2E and E2C interactions, specifically handling the challenges of interactive props. Our approach introduces a tri-mask-guided architecture with RGB-D joint denoising to ensure physically consistent interactions among the character, props, and environment. We further develop an efficient prior-driven data curation pipeline to construct high-quality relighting pairs without expensive rendering. Finally, a reference-conditioned mechanism enables controllable environment synthesis and precise prop replacement. Extensive experiments demonstrate that our framework significantly outperforms existing methods in cinematic-quality dynamic video compositing.",
+    "isAccessibleForFree": true,
+    "mainEntity": {
+      "@type": "WebPage",
+      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "Video Editing"
+      },
+      {
+        "@type": "Thing", 
+        "name": "Cinematic Compositing"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <main id="main-content">
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">Cinematic Compositing Using Character-Environment-Harmonized Video Generation Models</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Teaser -->
+<section class="section teaser-section" id="teaser">
+  <div class="container is-max-widescreen">
+    <div class="tldr-box">
+      <h2 class="title is-4">TL;DR</h2>
+      <p>
+        Given green-screen character footage, predicted depth, and a text prompt, our method synthesizes cinematic environments while preserving physical interaction and harmonizing lighting between characters, props, and the scene. The unified framework supports relighting, prop replacement, and prop/background generation through adaptive RGB, depth, and unconditioned input regions.
+      </p>
+    </div>
+    <div class="teaser-group">
+      <div class="teaser-input-grid">
+        <article class="teaser-media-card"><span>RGB</span><video autoplay controls muted loop playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser1/setting1/rgb.mp4"></video></article>
+        <article class="teaser-media-card"><span>Depth</span><video autoplay controls muted loop playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser1/setting1/depth.mp4"></video></article>
+      </div>
+      <div class="teaser-switcher" data-teaser-switcher>
+        <button class="teaser-nav teaser-nav-prev" type="button" aria-label="Previous setting">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="teaser-viewport">
+        <div class="teaser-slides">
+          <article class="teaser-slide is-active">
+            <div class="teaser-pair">
+              <div class="teaser-media-card"><span>Input Conditions Visualization</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser1/setting1/visualization.mp4"></video></div>
+              <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser1/setting1/result.mp4"></video></div>
+            </div>
+            <p class="teaser-prompt">Bright kitchen with warm morning light and green styling.</p>
+          </article>
+          <article class="teaser-slide">
+            <div class="teaser-pair">
+              <div class="teaser-media-card"><span>Input Conditions Visualization</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser1/setting2/visualization.mp4"></video></div>
+              <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser1/setting2/result.mp4"></video></div>
+            </div>
+            <p class="teaser-prompt">Outdoor tree shade with moving highlights and leafy shadows.</p>
+          </article>
+          <article class="teaser-slide">
+            <div class="teaser-pair">
+              <div class="teaser-media-card"><span>Input Conditions Visualization</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser1/setting3/visualization.mp4"></video></div>
+              <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser1/setting3/result.mp4"></video></div>
+            </div>
+            <p class="teaser-prompt">Futuristic lab with blue neon profile highlights.</p>
+          </article>
+        </div>
+        </div>
+        <button class="teaser-nav teaser-nav-next" type="button" aria-label="Next setting">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="teaser-group">
+      <div class="teaser-input-grid">
+        <article class="teaser-media-card"><span>RGB</span><video autoplay controls muted loop playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser2/setting1/rgb.mp4"></video></article>
+        <article class="teaser-media-card"><span>Depth</span><video autoplay controls muted loop playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser2/setting1/depth.mp4"></video></article>
+      </div>
+      <div class="teaser-switcher" data-teaser-switcher>
+        <button class="teaser-nav teaser-nav-prev" type="button" aria-label="Previous setting">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="teaser-viewport">
+        <div class="teaser-slides">
+          <article class="teaser-slide is-active">
+            <div class="teaser-pair">
+              <div class="teaser-media-card"><span>Input Conditions Visualization</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser2/setting1/visualization.mp4"></video></div>
+              <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser2/setting1/result.mp4"></video></div>
+            </div>
+            <p class="teaser-prompt">Gothic church with candles, green clothing, and an ancient book.</p>
+          </article>
+          <article class="teaser-slide">
+            <div class="teaser-pair">
+              <div class="teaser-media-card"><span>Input Conditions Visualization</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser2/setting2/visualization.mp4"></video></div>
+              <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser2/setting2/result.mp4"></video></div>
+            </div>
+            <p class="teaser-prompt">Gothic church variation with burgundy velvet and candle illumination.</p>
+          </article>
+          <article class="teaser-slide">
+            <div class="teaser-pair">
+              <div class="teaser-media-card"><span>Input Conditions Visualization</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser2/setting3/visualization.mp4"></video></div>
+              <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/teaser_output_videos/teaser2/setting3/result.mp4"></video></div>
+            </div>
+            <p class="teaser-prompt">Modern library with bright natural light and navy styling.</p>
+          </article>
+        </div>
+        </div>
+        <button class="teaser-nav teaser-nav-next" type="button" aria-label="Next setting">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End teaser -->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Cinematic compositing aims to integrate green-screen characters into novel environments while maintaining physical and photometric realism. Previous methods often fail to capture the complex bidirectional interactions between characters and their surroundings, which we characterize as Character-to-Environment (C2E) physical interaction and Environment-to-Character (E2C) lighting harmonization. To address this, we propose an end-to-end video diffusion framework that jointly models C2E and E2C interactions, specifically handling the challenges of interactive props. Our approach introduces a tri-mask-guided architecture with RGB-D joint denoising to ensure physically consistent interactions among the character, props, and environment. We further develop an efficient prior-driven data curation pipeline to construct high-quality relighting pairs without expensive rendering. Finally, a reference-conditioned mechanism enables controllable environment synthesis and precise prop replacement. Extensive experiments demonstrate that our framework significantly outperforms existing methods in cinematic-quality dynamic video compositing.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+<!-- Results -->
+<section class="section results-section" id="results">
+  <div class="container is-max-widescreen">
+    <h2 class="title is-3 has-text-centered">Results</h2>
+
+    <div class="result-row">
+      <div class="teaser-switcher result-switcher" data-teaser-switcher>
+        <button class="teaser-nav teaser-nav-prev" type="button" aria-label="Previous result">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="teaser-viewport">
+          <div class="teaser-slides">
+            <article class="teaser-slide is-active">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Green Screen Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/pexel_9488551_p0_input.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/pexel_9488551_p0_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Green Screen Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/ablation_lighting_input.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/ablation_lighting_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Green Screen Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/ablation_interaction_input.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/ablation_interaction_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Green Screen Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/vm240k_0088_p1_input.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/vm240k_0088_p1_result.mp4"></video></div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="teaser-nav teaser-nav-next" type="button" aria-label="Next result">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="result-row">
+      <div class="teaser-switcher result-switcher" data-teaser-switcher>
+        <button class="teaser-nav teaser-nav-prev" type="button" aria-label="Previous result">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="teaser-viewport">
+          <div class="teaser-slides">
+            <article class="teaser-slide is-active">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Green Screen Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/3209176-hd_1280_720_25fps_p1_input.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/3209176-hd_1280_720_25fps_p1_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Green Screen Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/vm240k_0244_p1_input.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/vm240k_0244_p1_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Green Screen Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/vecteezy_1797048_input.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/vecteezy_1797048_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Green Screen Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/pexel_10446094_p1_input.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/results/pexel_10446094_p1_result.mp4"></video></div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="teaser-nav teaser-nav-next" type="button" aria-label="Next result">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End results -->
+
+<!-- Real-world applications -->
+<section class="section results-section" id="real-world-results">
+  <div class="container is-max-widescreen">
+    <h2 class="title is-3 has-text-centered">Application on Real-world Videos</h2>
+
+    <div class="result-row">
+      <div class="teaser-switcher result-switcher" data-teaser-switcher>
+        <button class="teaser-nav teaser-nav-prev" type="button" aria-label="Previous real-world result">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="teaser-viewport">
+          <div class="teaser-slides">
+            <article class="teaser-slide is-active">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Real-world Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/rgb/pexel_32553963.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/result/pexel_32553963_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Real-world Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/rgb/pexel_5813066.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/result/pexel_5813066_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Real-world Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/rgb/pexel_6637317.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/result/pexel_6637317_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Real-world Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/rgb/pexel_7083360.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/result/pexel_7083360_result.mp4"></video></div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="teaser-nav teaser-nav-next" type="button" aria-label="Next real-world result">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="result-row">
+      <div class="teaser-switcher result-switcher" data-teaser-switcher>
+        <button class="teaser-nav teaser-nav-prev" type="button" aria-label="Previous real-world result">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="teaser-viewport">
+          <div class="teaser-slides">
+            <article class="teaser-slide is-active">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Real-world Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/rgb/pexel_7782524.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/result/pexel_7782524_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Real-world Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/rgb/pexel_8044780.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/result/pexel_8044780_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Real-world Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/rgb/pexel_8979640.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/result/pexel_8979640_result.mp4"></video></div>
+              </div>
+            </article>
+            <article class="teaser-slide">
+              <div class="teaser-pair">
+                <div class="teaser-media-card"><span>Real-world Video</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/rgb/pexel_9464123.mp4"></video></div>
+                <div class="teaser-media-card"><span>Result</span><video autoplay controls muted playsinline preload="metadata" src="static/videos/0610/result/pexel_9464123_result.mp4"></video></div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="teaser-nav teaser-nav-next" type="button" aria-label="Next real-world result">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End real-world applications -->
+  <footer class='footer'></footer>
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
+
